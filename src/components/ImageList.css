@@ -1,0 +1,54 @@
+/* mỗi row có 4-5 ảnh */
+.image-list-container {
+  padding: 20px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.image-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.image-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* input + btn: hover sẽ shadow */
+.image-card input[type="text"],
+.image-card button {
+  margin-top: 5px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: box-shadow 0.2s;
+}
+
+.image-card input[type="text"]:hover,
+.image-card button:hover {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* hiển thị nội dung cmt bỏ dấu chấm đầu */
+.image-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.image-card button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.image-card button svg {
+  font-size: 18px;
+}
